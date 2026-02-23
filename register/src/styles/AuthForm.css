@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-box {
+  width: 380px;
+  min-height: 420px;
+  background: #111;
+  border-radius: 16px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 40px rgba(255, 0, 0, 0.3);
+}
+
+.form {
+  padding: 40px 35px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.form h2 {
+  color: #fff;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.form input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #1f1f1f;
+  color: #fff;
+}
+
+.form button {
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: crimson;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.form button:hover {
+  background: darkred;
+}
+
+.form p {
+  margin-top: 10px;
+  text-align: center;
+  color: #aaa;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.form span {
+  color: crimson;
+}
+
+.login {
+  transform: translateX(0);
+}
+
+.signup {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: translateX(100%);
+}
+
+.auth-box.active .login {
+  transform: translateX(-100%);
+  opacity: 0;
+}
+
+.auth-box.active .signup {
+  transform: translateX(0);
+  opacity: 1;
+}
